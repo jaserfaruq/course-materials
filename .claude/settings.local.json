@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(mkdir:*)",
+      "Bash(open:*)",
+      "Bash(cd:*)",
+      "Bash(npx create-next-app@latest:*)",
+      "Bash(which:*)",
+      "Bash(echo:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)",
+      "Bash(source:*)",
+      "Bash(node:*)",
+      "Bash(mv:*)",
+      "Bash(npm run:*)",
+      "Bash(sleep:*)",
+      "Bash(lsof:*)",
+      "Bash(gh:*)",
+      "Bash(brew:*)",
+      "Bash(git init:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(vercel:*)",
+      "Bash(npm i:*)",
+      "Bash(sudo:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vercel:*)",
+      "Bash(rm:*)",
+      "WebFetch",
+      "Bash(curl:*)",
+      "Bash(git status:*)",
+      "Bash(git remote:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
